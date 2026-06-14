@@ -50,10 +50,14 @@ Checkpoints and missions
 Sound effects and background music
 Advanced vehicle physics
 Mobile optimization
-License
 
-This project is for learning and portfolio purposes. Please ensure compliance with the licenses of any third-party assets used from the Unity Asset Store.
+Screenshots
+<img width="1360" height="657" alt="car game 1" src="https://github.com/user-attachments/assets/a047319a-e630-4e54-b4af-0777c6ff9a41" />
+<img width="639" height="233" alt="car game 3" src="https://github.com/user-attachments/assets/1cf9f789-9875-4502-a1e0-8896c5f99d2b" />
+<img width="643" height="237" alt="car game 2" src="https://github.com/user-attachments/assets/633c9915-ab07-494e-a4a0-cfdfee583c63" />
+
+
 
 Author
 
-Developed by [Muqeet Ahmed] using Unity and C#.
+Developed by Muqeet Ahmed using Unity and C#.
